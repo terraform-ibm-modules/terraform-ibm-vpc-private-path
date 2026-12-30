@@ -37,3 +37,9 @@ variable "access_tags" {
   default     = []
   nullable    = false
 }
+
+variable "rsa_bits" {
+  type        = number
+  description = "Size of the generated RSA SSH key, in bits"
+  default     = 4096
+}
