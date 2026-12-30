@@ -39,6 +39,7 @@ resource "ibm_is_subnet" "provider_subnet" {
 
 resource "tls_private_key" "ssh_key" {
   algorithm = "RSA"
+  rsa_bits  = var.rsa_bits
 }
 
 resource "ibm_is_ssh_key" "public_key" {
